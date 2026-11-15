@@ -6,3 +6,5 @@ mlflow
 pandas
 ultralytics
 huggingface-hub
+psycopg2-binary
+python-dotenv
